@@ -99,7 +99,7 @@ def gen_00():
         _code(
             "# Verify API key (only needed for live demos)\n"
             "import os\n"
-            "key = os.environ.get('ANTHROPIC_API_KEY', '')\n"
+            "key = os.environ.get('ANTHROPIC_API_KEY_DIRECT') or os.environ.get('ANTHROPIC_API_KEY', '')\n"
             "if key and key != 'your-api-key-here':\n"
             "    print('[OK] ANTHROPIC_API_KEY is set')\n"
             "else:\n"
